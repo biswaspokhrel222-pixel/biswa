@@ -1,0 +1,14 @@
+{
+  "socketPath": "\\\\.\\pipe\\mcp-ed7881c0-3a29-44b1-ae5c-99d9559ca6b3.sock",
+  "scheme": "pipe",
+  "headers": {
+    "Authorization": "Nonce 65b89cb7-b4a1-4ae9-9c27-216b4c113be4"
+  },
+  "pid": 22600,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1775215948318,
+  "workspaceFolders": [
+    "c:\\Users\\biswa\\OneDrive\\Desktop\\html test file"
+  ],
+  "isTrusted": true
+}
